@@ -1,3 +1,3 @@
 ```
-Copyright (C) 2014 BeaconMine blockserver.org
+Copyright © 2014 BeaconMine blockserver.org
 ```
