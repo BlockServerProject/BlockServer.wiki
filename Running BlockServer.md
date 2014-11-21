@@ -8,7 +8,7 @@ The best way to get BlockServer, is to get the latest source code from our repo 
 
 ### Before building:
 
-First you must have maven installed. You can find out installation instructions [here](http://maven.apache.org/download.cgi#Installation). Also, make sure you have a fresh copy of BlockServer. You can get that [here](https://github.com/BlockServerProject/BlockServer/new.zip). You must also have Oracle's JDK installed (preferably Java 7). I will not go over how to install that here, a quick google search will help that (if you're too lazy to use google, [click here](lmgtfy.com/?q=jdk+7+install+tutorial)).
+First you must have maven installed. You can find out installation instructions [here](http://maven.apache.org/download.cgi#Installation). Also, make sure you have a fresh copy of BlockServer. You can get that [here](https://github.com/BlockServerProject/BlockServer/archive/new.zip). You must also have Oracle's JDK installed (preferably Java 7). I will not go over how to install that here, a quick google search will help that (if you're too lazy to use google, [click here](lmgtfy.com/?q=jdk+7+install+tutorial)).
 
 ### Building and running:
 
@@ -21,4 +21,3 @@ If it pops up and gives you the version, then it is working well. Finally, we ca
 mvn package
 ```
 in the root directory of your BlockServer clone. Then it should provide you with a folder named "target". Open that up and you will have a JAR of BlockServer, and the required libraries! Just make sure all the stuff in "target" stays with the JAR, or else it will not run.
-
