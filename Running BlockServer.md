@@ -5,6 +5,7 @@ There are a few ways to run BlockServer. Most of them will be documented here.
 
 The best way to get BlockServer, is to get the latest source code from our repo and compile it using [Maven](http://maven.apache.org/). I put together this little guide to help you compile. Also, in order to run the following libraries must be found in a directory named "lib":
 * Apache Log4j2 (log4j-api-2.0-rc1.jar, and log4j2-core-2.0-rc1.jar).
+* BlockServer-IOLib (Can be downloaded [here](https://github.com/BlockServerProject/BlockServer-IO-Lib)).
 
 ### Before building:
 
