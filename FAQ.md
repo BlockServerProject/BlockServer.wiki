@@ -1,7 +1,7 @@
 
 ### How do I use BlockServer?
 
-Well, there are a few ways to run/use BlockServer. The most common use is as a MCPE Server. However, with extra "modules" you can use BlockServer as a server for other protocols such as MCPC and even non-minecraft ones (HTTP, IRC etc.). For help on running BlockServer visit [https://github.com/BlockServerProject/BlockServer/wiki/Running-BlockServer](here.).
+Well, there are a few ways to run/use BlockServer. The most common use is as a MCPE Server. However, with extra "modules" you can use BlockServer as a server for other protocols such as MCPC and even non-minecraft ones (HTTP, IRC etc.). For help on running BlockServer visit [https://github.com/BlockServerProject/BlockServer/wiki/Running-BlockServer].
 
 ### What are modules, and how do I use them?
 
