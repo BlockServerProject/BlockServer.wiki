@@ -1,7 +1,15 @@
 
+### What is BlockServer?
+
+BlockServer is an open source platform for Minecraft server software. It is very extensible and open source. This repository contains the core which is needed to run and load the extra modules which allow players to connect to the server.
+
 ### How do I use BlockServer?
 
 Well, there are a few ways to run/use BlockServer. The most common use is as a MCPE Server. However, with extra "modules" you can use BlockServer as a server for other protocols such as MCPC and even non-minecraft ones (HTTP, IRC etc.). For help on running BlockServer visit [https://github.com/BlockServerProject/BlockServer/wiki/Running-BlockServer].
+
+### How can I help?
+
+
 
 ### What are modules, and how do I use them?
 
